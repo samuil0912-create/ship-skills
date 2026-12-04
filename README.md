@@ -19,7 +19,7 @@ cp -r ship-skills/skills/* ~/.claude/skills/
 ```
 
 Or copy a single skill folder into `~/.claude/skills/` (personal) or `.claude/skills/` (one project).
-On claude.ai, upload a skill folder as a zip in Settings → Capabilities → Skills.
+On claude.ai, zip a skill folder and upload it in the Skills settings.
 
 ## ship-check audit script
 
